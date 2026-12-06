@@ -167,6 +167,14 @@
           "description": "Games are detected by the Power Plan extension (its background command must be enabled)"
         },
         {
+          "name": "blockHotkeys",
+          "title": "Block While Gaming",
+          "type": "textfield",
+          "required": false,
+          "default": "Ctrl+Shift+D",
+          "description": "Key combinations swallowed while a game runs, comma-separated (default: Raycast Dictation). Empty = off. Games are detected by the Power Plan extension."
+        },
+        {
           "name": "cs2",
           "title": "Counter-Strike 2",
           "label": "Game State Integration for the CS2 Reactive effect",

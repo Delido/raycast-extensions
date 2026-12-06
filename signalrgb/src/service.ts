@@ -128,7 +128,13 @@ export async function writeServiceConfig(prefs: Preferences.CompanionService) {
       pollSeconds: 60,
       soundPath: join(environment.assetsPath, "battery_low.wav"),
     },
-    gameMode: { enabled: prefs.gameMode },
+    gameMode: {
+      enabled: prefs.gameMode,
+      blockHotkeys: (prefs.blockHotkeys ?? "")
+        .split(",")
+        .map((s) => s.trim())
+        .filter(Boolean),
+    },
     cs2: { enabled: prefs.cs2, port: 3000, httpsPort: 3443, token: "signalcompanion" },
     audio: { rotation: [] as string[] },
     teamspeak: { enabled: prefs.teamspeak, followTeamSpeak: prefs.teamspeakFollow },

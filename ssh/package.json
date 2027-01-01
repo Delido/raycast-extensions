@@ -142,7 +142,7 @@
   "dependencies": {
     "@raycast/api": "^2.8.2",
     "@raycast/utils": "^2.3.2",
-    "ssh2": "^1.17.0"
+    "ssh2": "^2.0.0"
   },
   "scripts": {
     "build": "npm run vendor && ray build",
